@@ -1,0 +1,44 @@
+spring:
+  flyway:
+    enabled: true
+  devtools:
+    restart:
+      enabled: true
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+  application:
+    name: b2bsales
+
+
+external:
+  brasil-api:
+    url: https://brasilapi.com.br/api
+
+kind: Application
+
+scalar:
+  actuator-enabled: true
+  enabled: true
+  url: http://localhost:8080/v3/api-docs
+  path: /docs
+  page-title: B2B Sales | Documentação da API
+  dark-mode: true
+  theme: deep_space
+  layout: modern
+  servers:
+    - url: http://localhost:8080
+      description: Servidor de desenvolvimento
+  base-server-url: http://localhost:8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,docs
