@@ -1,0 +1,8 @@
+ALTER TABLE companies
+    ADD deleted BOOLEAN NOT NULL DEFAULT false;
+
+ALTER TABLE companies
+    ADD deleted_at TIMESTAMP WITHOUT TIME ZONE;
+
+ALTER TABLE companies
+    ADD status VARCHAR(255) NOT NULL DEFAULT 'ACTIVE';
