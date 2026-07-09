@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/${DB_NAME}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+jwt:
+  key: YnJhc2lsI2NvcmludGhpYW5zI2JyYXNpbGhleGE=
+  expiration: 86400000
